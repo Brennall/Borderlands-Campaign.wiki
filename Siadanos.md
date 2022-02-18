@@ -15,10 +15,13 @@ Responsible for patrolling the city’s streets and walls, dealing with petty cr
 ## The Merchant Guild
 Controlling mercantile trade within Siadanos. From the Merchant Guildhouse, it licenses merchants and professionals to do business within Siadanos, administers the Plaza of the Pantheon, runs auctions, brokers transactions, and provides moneylending. Guildmaster Peristo Pontivorus is a hardworking man concerned with the threats to his city.
 
-A number of other craft guilds also exist within Cyfaraun, but they are largely docile, their leaders well-bribed by the merchants with whom they do business. The only independent organization is the Mercenary Guild, a consortium of sellswords licensed by the Empire to provide private military service in the Borderlands. The guild’s headquarters lies in the North District. Guildmaster Stodius Mal is actively soliciting for more mercenaries, as he thinks business is going to be good in the years ahead.
+A number of other craft guilds also exist within Siadanos, but they are largely docile, their leaders well-bribed by the merchants with whom they do business. The only independent organization is the Mercenary Guild, a consortium of sellswords licensed by the Empire to provide private military service in the Borderlands. The guild’s headquarters lies in the North District. Guildmaster Stodius Mal is actively soliciting for more mercenaries, as he thinks business is going to be good in the years ahead.
 
-The Tower of Knowledge is a scholastic order devoted to philosophy and magic. All members of the order are considered initiates to Istreus, the Master of Secrets, and eligible to perform holy rites to the god. The local Chapterhouse of the Tower of Knowledge (colloquially just called “the Tower of Knowledge” since it’s the only one in the city) is built in an old elven Temple of Taliesin. The current Regent is Ethos Iskanokeus.
+## The Tower of Knowledge
+A scholastic order devoted to philosophy and magic. All members of the order are considered initiates to Istreus, the Master of Secrets, and eligible to perform holy rites to the god. The local Chapterhouse of the Tower of Knowledge (colloquially just called “the Tower of Knowledge” since it’s the only one in the city) is built in an old elven Temple of Taliesin. The current Regent is Ethos Iskanokeus.
 
+## Temple of the Empyreans
+The Temple of the Empyreans is a two-story structure of white marble 65’ wide and 30’ deep with 30’ ceilings supported by a 10’ wide arcade of columns adorned with ivory. The interior of the structure is 45’ wide and 20’ deep. The main entrance is via the 15’ tall portico on the wall facing the Plaza of the Pantheon. Priestesses of the gods of the Empyreans can be found here, including Reverend Mother Madelyn, Blade-Priestess Melluin, Myrrdin of the Muses and Sister Malefa of the Sisters of Mourning.
 
 
 
